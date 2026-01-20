@@ -1,8 +1,8 @@
 Python Mini Projects Using NumPy
 This repository contains two beginner-friendly Python mini projects developed using Python and NumPy. These projects focus on solving real-world problems while strengthening core programming concepts such as arrays, loops, and conditional statements.
-Projects Included:
+"Projects Included:
 1.Student Marks Analyzer
-2.Daily Expense Tracker
+2.Daily Expense Tracker"
 
 Student Marks Analyzer:
 
